@@ -6,7 +6,7 @@
        "background_color" : "#ffffff" ,
        "description": "TVHeadend web front-end",
        "icons": [{
-               "src": "images/logo-square.png",
-               "sizes": "280x280"
+               "src": "images/logo.png",
+               "sizes": "150x174"
        }]
 }
