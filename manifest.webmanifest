@@ -4,9 +4,5 @@
        "start_url": "TVHadmin.php",
        "display": "standalone",
        "background_color" : "#ffffff" ,
-       "description": "TVHeadend web front-end",
-       "icons": [{
-               "src": "images/logo.png",
-               "sizes": "150x174"
-       }]
+       "description": "Web client for Tvheadend",
 }

@@ -33,7 +33,7 @@
 <div id="container">
   <div id="navigation">
     <div class="logo">
-      <img src="images/logo.png" alt="TVHeadend Logo" width="150">
+      TVHadmin
     </div>
     <div class="nav_bar">
 <?php

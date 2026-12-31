@@ -357,9 +357,13 @@ select.channels {
 	padding: 1em 0px;
 }
 #navigation .logo {
-	padding-top: 1em;
-	padding-bottom: 2em;
-	width: 150px;
+        padding-top: 1em;
+        padding-bottom: 1em;
+        width: 150px;
+        font-weight: bold;
+        color: #fa7f00;
+        font-size: 26px;
+        text-align: center;
 }
 #navigation .navi {
 	padding-top: 6px;
